@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .tt {
+        height: 600px;
+        box-shadow: 0px 0px 25px aqua;
+        margin: auto;
+        animation: linear 0.1s infinite laser;
+      }
+
+      @keyframes laser {
+        from {
+          width: 5px;
+          background: linear-gradient(to top, white 20%, aqua);
+        }
+        to {
+          width: 10px;
+          background: linear-gradient(to top, white 10%, aqua);
+        }
+      }
+
+      .tt2 {
+        width: 200px;
+        height: 200px;
+        animation: linear 0.2s enlarge;
+        background-color: black;
+      }
+
+      @keyframes enlarge {
+        from {
+          transform: scale(1);
+          opacity: 1;
+        }
+        to {
+          transform: scale(1.2);
+          opacity: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="tt"></div>
+    <div class="tt2"></div>
+    <script></script>
+  </body>
+</html>
